@@ -41,16 +41,4 @@ The following table contains the list of the designs on Agilex™ 7 FPGA F-Serie
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-# 2. agf027f1es-dev-devkit
-Example Designs using Nios V as the core based on  Agilex™ 7 FPGA F-Series Development Kit (2xF-Tile)
-
-Development kit product page - https://www.altera.com/products/devkit/po-3004/agilex-7-fpga-f-series-development-kit-2x-f-tile-agf023.html
-
-The following table contains the list of the designs on Agilex™ 7 FPGA F-Series Development Kit (2xF-Tile)
-
-| No # | Design Name Prefix (Nios V core) | Design Name Suffix (Functions) | Description |
-| - | --- | ------ | ----------- |
-| 1 | Nios V/m | Nios V/m Transceiver Loopback design | This design demonstrates the serial loopback via QSFPDD on Agilex™ 7 FPGA F-Series Development Kit (2xF-Tile)  <br>[Design details](agf027f1es-dev-devkit/niosv_m/xcver_ser_lp/docs/Nios_Vm_Processor_PAM4_8x53Gbps_with_QSFPDD_Serial_loopback_design.md) |
-
-
 Refer to the documents in the following link for More information on the Nios V Processor core - [https://www.intel.com/content/www/us/en/support/programmable/support-resources/support-centers/nios-v-support.html ](https://www.intel.com/content/www/us/en/support/programmable/support-resources/support-centers/nios-v-support.html#introtext_1506028531_1693475107)

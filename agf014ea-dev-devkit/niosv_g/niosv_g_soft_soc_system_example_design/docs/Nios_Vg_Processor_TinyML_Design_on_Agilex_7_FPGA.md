@@ -8,7 +8,7 @@ This System Example Design includes a Nios® V/g processor connected to various 
 The objective of the design is to accomplish data transfer between the processor and soft IP peripherals. Each peripheral has a dedicated application which demonstrates it's basic use.
 
  
- ![Block Diagram](https://github.com/altera-fpga/agilex7-ed-niosv/blob/rel/26.1.1/agf014ea-dev-devkit/niosv_g/niosv_g_soft_soc_system_example_design/img/soft_soc_system_example_block_design.png)
+ ![Block Diagram](https://github.com/altera-fpga/agilex7-ed-niosv/blob/rel/26.3.1/agf014ea-dev-devkit/niosv_g/niosv_g_soft_soc_system_example_design/img/soft_soc_system_example_block_design.png)
 
 ## Project Details
 
@@ -16,18 +16,18 @@ The objective of the design is to accomplish data transfer between the processor
 - **Source**: Github
 - **Design Support**: CTH
 - **Family**: Agilex 7
-- **Quartus Version**: 26.1.1
-- **Development Kit**: Agilex® 7 FPGA F-Series Development Kit P-Tile and E-Tile DK-DEV-AGF014EA
+- **Quartus Version**: 26.3.1
+- **Development Kit**: Agilex 7 FPGA F-Series Development Kit (P-Tile and E-Tile) DK-DEV-AGF014EB
 - **Device Part**: AGFB014R24B2E2V
 - **Design Package**: agilex7_niosv_g_soft_soc_system_example_design.zip
 - **Category**: Nios V
-- **URL**: https://github.com/altera-fpga/agilex7-ed-niosv/blob/rel/26.1.1/agf014ea-dev-devkit/niosv_g/niosv_g_soft_soc_system_example_design
-- **download URL**: https://github.com/altera-fpga/agilex7-ed-niosv/releases/download/26.1.1/agilex7_niosv_g_soft_soc_system_example_design.zip
+- **URL**: https://github.com/altera-fpga/agilex7-ed-niosv/blob/rel/26.3.1/agf014ea-dev-devkit/niosv_g/niosv_g_soft_soc_system_example_design
+- **download URL**: https://github.com/altera-fpga/agilex7-ed-niosv/releases/download/26.3.1/agilex7_niosv_g_soft_soc_system_example_design.zip
 
 ## Documentation
 
 - **Title**: Design Document
-**URL**: https://github.com/altera-fpga/agilex7-ed-niosv/blob/rel/26.1.1/agf014ea-dev-devkit/niosv_g/niosv_g_soft_soc_system_example_design/docs/Niosv_g_processor_soft_soc_system_example_design_on_Agilex_7_FPGA.md
+**URL**: https://github.com/altera-fpga/agilex7-ed-niosv/blob/rel/26.3.1/agf014ea-dev-devkit/niosv_g/niosv_g_soft_soc_system_example_design/docs/Niosv_g_processor_soft_soc_system_example_design_on_Agilex_7_FPGA.md
 
 # Getting Started
 

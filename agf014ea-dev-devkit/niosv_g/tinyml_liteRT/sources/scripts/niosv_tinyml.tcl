@@ -1,21 +1,21 @@
-# Copyright (C) 2025  Intel Corporation. All rights reserved.
-# Your use of Intel Corporation's design tools, logic functions 
+# Copyright (C) 2026  Altera Corporation. All rights reserved.
+# Your use of Altera Corporation's design tools, logic functions 
 # and other software and tools, and any partner logic 
 # functions, and any output files from any of the foregoing 
 # (including device programming or simulation files), and any 
 # associated documentation or information are expressly subject 
-# to the terms and conditions of the Intel Program License 
-# Subscription Agreement, the Intel Quartus Prime License Agreement,
-# the Intel FPGA IP License Agreement, or other applicable license
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, the Altera Quartus Prime License Agreement,
+# the Altera IP License Agreement, or other applicable license
 # agreement, including, without limitation, that your use is for
 # the sole purpose of programming logic devices manufactured by
-# Intel and sold by Intel or its authorized distributors.  Please
-# refer to the Intel FPGA Software License Subscription Agreements 
+# Altera and sold by Altera or its authorized distributors.  Please
+# refer to the Altera Software License Subscription Agreements 
 # on the Quartus Prime software download page.
 
 # Quartus Prime: Generate Tcl File for Project
 # File: niosv_tinyml.tcl
-# Generated on: Tue Jan  7 03:42:57 2025
+# Generated on: Tue Dec 22 01:47:18 2026
 
 # Load Quartus Prime Tcl Project package
 package require ::quartus::project
@@ -44,11 +44,11 @@ if {$make_assignments} {
 	set_global_assignment -name TOP_LEVEL_ENTITY sys
 	set_global_assignment -name ORIGINAL_QUARTUS_VERSION 24.2.0
 	set_global_assignment -name PROJECT_CREATION_TIME_DATE "09:54:27  JULY 19, 2024"
-	set_global_assignment -name LAST_QUARTUS_VERSION "25.1.0 Pro Edition"
+	set_global_assignment -name LAST_QUARTUS_VERSION "26.3.1 Pro Edition"
 	set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
 	set_global_assignment -name FAMILY "Agilex 7"
 	set_global_assignment -name DEVICE AGFB014R24B2E2V
-	set_global_assignment -name BOARD "Agilex 7 FPGA F-Series Development Kit P-Tile and E-Tile DK-DEV-AGF014EA"
+	set_global_assignment -name BOARD "Agilex 7 FPGA F-Series Development Kit (P-Tile and E-Tile) DK-DEV-AGF014EB"
 	set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
 	set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
 	set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
@@ -66,14 +66,16 @@ if {$make_assignments} {
 	set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL
 	set_global_assignment -name NUMBER_OF_SLAVE_DEVICE 1
 	set_global_assignment -name SDC_FILE top.sdc
-	set_global_assignment -name IP_FILE ip/sys/sys_clock_in.ip
-	set_global_assignment -name QSYS_FILE sys.qsys
-	set_global_assignment -name IP_FILE ip/sys/sys_intel_niosv_g_0.ip
-	set_global_assignment -name IP_FILE ip/sys/sys_intel_onchip_memory_0.ip
-	set_global_assignment -name IP_FILE ip/sys/sys_jtag_uart_0.ip
-	set_global_assignment -name IP_FILE ip/sys/sys_sysid_qsys_0.ip
-	set_global_assignment -name IP_FILE ip/sys/sys_iopll_0.ip
-	set_global_assignment -name IP_FILE ip/sys/sys_s10_user_rst_clkgate_0.ip
+	set_global_assignment -name VDS_FILE src/vds/sys/sys.vds -tag "vds::sys"
+	set_global_assignment -name VDS_IP_FILE src/vds/sys/ip/sys_clock_in.ip -tag "vds::sys"
+	set_global_assignment -name VDS_IP_FILE src/vds/sys/ip/sys_intel_niosv_g_0.ip -tag "vds::sys"
+	set_global_assignment -name VDS_IP_FILE src/vds/sys/ip/sys_intel_onchip_memory_0.ip -tag "vds::sys"
+	set_global_assignment -name VDS_IP_FILE src/vds/sys/ip/sys_jtag_uart_0.ip -tag "vds::sys"
+	set_global_assignment -name VDS_IP_FILE src/vds/sys/ip/sys_reset_bridge_0.ip -tag "vds::sys"
+	set_global_assignment -name VDS_IP_FILE src/vds/sys/ip/sys_s10_user_rst_clkgate_0.ip -tag "vds::sys"
+	set_global_assignment -name VDS_IP_FILE src/vds/sys/ip/sys_sysid_qsys_0.ip -tag "vds::sys"
+	set_location_assignment PIN_G26 -to clk_clk
+	set_instance_assignment -name IO_STANDARD "TRUE DIFFERENTIAL SIGNALING" -to clk_clk -entity sys
 
 	# Commit assignments
 	export_assignments
